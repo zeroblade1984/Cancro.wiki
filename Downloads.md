@@ -10,7 +10,7 @@ All Images are flashable via **TWRP**.
 * Custom Thermal control by Franciscofranco(now Automated)
 * Vibration control from Mi3-devs
 
-Grab builds here: [:package:](https://sourceforge.net/projects/xceedxcelerate/files/Galbi/)<br>
+Grab builds here: [:package:](https://sourceforge.net/projects/xceedxcelerate/files/Cancro/)<br>
 
 
 
